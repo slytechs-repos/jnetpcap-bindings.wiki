@@ -5,6 +5,7 @@ This page walks you through setting up development using jNetPcap module for pac
 * Native **libpcap** library installed on your system
   * **libpcap-dev** on Linux systems
   * **WinPcap** or **Npcap** on Microsoft Windows systems
+* Note that jNetPcap does not have any other external to JRE module dependencies. It is a stand-along module.
 # Installation
 There several ways to install `org.jnetpcap` module
 * add a Maven dependency to your pom.xml file
@@ -28,3 +29,8 @@ module my.project.module {
 In order to properly run `org.jnetpcap` module you need to add a couple of command line flags to your application startup and/or build system.
 1. java needs to be able to find the install native libpcap library `-Djava.library.path=$(absolute_path_to_libpcap)`
 2. For Java 19 and until later released fully incorporate _Foreign Function_ feature, you need to add to the startup and/or build system enable `--enable-features`
+3. For running _jUnit5_ tests, the command line `mvn test` should suffice. If manually setting up, note that the `src/test/java` source directory needs to be outside the module system, as unnamed module, and _jUnit5_ module added to the java's `classpath` not module-path.
+
+**Note 1** that unit tests utilize multiple tags and the default maven configuration is setup to only run tests which require normal `user-permission` and exclude `windows-api|unix-api|linux-api`, which leaves only tests which can run under regular user privileges and are well supported `libpcap-api` tests common to all platforms. Please see _javadocs_ for the `org.jnetpcap.test` package for details on available tags.
+
+**Note 2** the unit tests source code found in the _github_ repo are a good source of examples on every single _jNetPcap_ API call.
