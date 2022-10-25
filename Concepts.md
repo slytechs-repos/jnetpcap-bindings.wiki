@@ -23,7 +23,7 @@ These concepts are well explained in all libpcap related manuals but here is the
 6. Close the pcap handle after you are done, this is typically done with `try-with-resource` statement
 
 Here is an example:
-```
+```java
 List<PcapIf> allDevices = Pcap.findAllDevs();
 try (Pcap pcap = Pcap.create(allDevices.get(0))) {
   pcap.setSnaplen(16 * 1024);
@@ -34,7 +34,7 @@ try (Pcap pcap = Pcap.create(allDevices.get(0))) {
 }
 ```
 Where the method myPacketHandler will receive all 100 packets:
-```
+```java
 private void myPacketHandler(String message, PcapHeader header, byte[] packet) {
   System.out.println(message);
   System.out.printf("Packet [timestamp=%s, wirelen=%-4d caplen=%-4d %s]%n",
