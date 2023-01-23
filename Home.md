@@ -12,27 +12,24 @@ The license changed from LGPL to a less ristrictive Apache v2 license.
 Lastly, version 1 of jNetPcap, had a lot of functionality bundled in that did not belong at the libpcap binding level. In version 2 all extraneous functinality has been factored out into separate modules. This allows greater flexibility and less impact on the main jNetPcap module stability.
 
 ## Related modules
-| group | artifact | package |
-| --- | ----------- | ----------------- |
-| com.slytechs.jnet | jnet-common        | `com.slytechs.jnet.common` |
-| com.slytechs.jnet | jnet-layout        | `com.slytechs.jnet.layout` |
-| com.slytechs.jnet | jnet-packet        | `com.slytechs.jnet.packet` |
-| com.slytechs.jnet | jnet-protocol      | `com.slytechs.jnet.protocol` |
-| org.jnetpcap      | **jnetpcap**       | `org.jnetpcap` |
-| org.jnetpcap      | jnetpcap-packet    | `org.jnetpcap.packet` |
-| org.jnetpcap      | jnetpcap-protocol  | `org.jnetpcap.protocol` |
-| com.slytechs.jnet | **jnapatech**      | `com.slytechs.jnet.jnapatech` |
-| com.slytechs.jnet | jnapatech-packet   | `com.slytechs.jnet.jnapatech.packet` |
-| com.slytechs.jnet | jnapatech-protocol | `com.slytechs.jnet.jnapatech.protocol` |
-| com.slytechs.jnet | **jdpdk**          | `com.slytechs.jnet.jdpdk` |
-| com.slytechs.jnet | jdpdk-packet       | `com.slytechs.jnet.jdpdk.packet` |
-| com.slytechs.jnet | jdpdk-protocol     | `com.slytechs.jnet.jdpdk.protocol` |
-| com.slytechs.jnet | **jnetworks**      | `com.slytechs.jnet.jnetworks` |
-| com.slytechs.jnet | jnetworks-packet   | `com.slytechs.jnet.jnetworks.packet` |
-| com.slytechs.jnet | jnetworks-protocol | `com.slytechs.jnet.jnetworks.protocol` |
-| com.slytechs.jnet | jnetworks-pcap     | `com.slytechs.jnet.jnetworks.pcap` |
-| com.slytechs.jnet | jnetworks-napatech | `com.slytechs.jnet.jnetworks.napatech` |
-| com.slytechs.jnet | jnetworks-dpdk     | `com.slytechs.jnet.jnetworks.dpdk` |
+| group | artifact | package | Description |
+| --- | ----------- | ----------------- | --------------------------------- | 
+| com.slytechs.jnet | jnet-common        | `com.slytechs.jnet.common` | Common definitions |
+| com.slytechs.jnet | jnet-layout        | `com.slytechs.jnet.layout` | Binary structure layout |
+| com.slytechs.jnet | jnet-packet        | `com.slytechs.jnet.packet` | Net packet implementation |
+| com.slytechs.jnet | jnet-protocol      | `com.slytechs.jnet.protocol` | Net protocol definitions |
+| org.jnetpcap      | **jnetpcap**       | `org.jnetpcap` | Main libpcap java wrapper implemenation |
+| org.jnetpcap      | jnetpcap-packet    | `org.jnetpcap.packet` | Pcap packet implementation for jNetPcap |
+| org.jnetpcap      | jnetpcap-protocol  | `org.jnetpcap.protocol` | Pcap specific protocol implementation |
+| com.slytechs.jnet | **jnapatech**      | `com.slytechs.jnet.jnapatech` | Napatech NtAPI java wrapper implementation |
+| com.slytechs.jnet | jnapatech-packet   | `com.slytechs.jnet.jnapatech.packet` | Napatech packet implementation for jNapatech |
+| com.slytechs.jnet | **jdpdk**          | `com.slytechs.jnet.jdpdk` | Intel's DPDK java wrapper implementation |
+| com.slytechs.jnet | jdpdk-packet       | `com.slytechs.jnet.jdpdk.packet` | DPDK's packet implementation for jDPDK|
+| com.slytechs.jnet | **jnetworks**      | `com.slytechs.jnet.jnetworks` | High performance _Network Analyzer_ with reassembly and multi-CPU loading|
+| com.slytechs.jnet | jnetworks-packet   | `com.slytechs.jnet.jnetworks.packet` | A packet implementation for jNetworks |
+| com.slytechs.jnet | jnetworks-pcap     | `com.slytechs.jnet.jnetworks.pcap` | Libpcap binding for jNetworks |
+| com.slytechs.jnet | jnetworks-napatech | `com.slytechs.jnet.jnetworks.napatech` | Napatech binding for jNetworks |
+| com.slytechs.jnet | jnetworks-dpdk     | `com.slytechs.jnet.jnetworks.dpdk` | Intel binding for jNetworks |
 
 ## Notes
 **Note:** To enable root privilege for Java applications to access certain priviledged functions
