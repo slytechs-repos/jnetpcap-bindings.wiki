@@ -15,7 +15,7 @@ Lastly, version 1 of jNetPcap, had a lot of functionality bundled in that did no
 
 ### GroupId: com.slytechs.jnet
 
-| artifact | package | Description |
+| Artifact | Package | Description |
 | ------------------ | -------------------------------------- | ------------------------------------------------------------------------- | 
 | jnet-common        | `com.slytechs.jnet.common`             | Common definitions |
 | jnet-layout        | `com.slytechs.jnet.layout`             | Binary structure layout |
