@@ -33,9 +33,11 @@ Lastly, version 1 of jNetPcap, had a lot of functionality bundled in that did no
 | ------------------ | -------------------------------------- | ------------------------------------------------------------------------- | 
 
 ## Notes
-**Note:** All modules are licensed under [Sly Technologies Free License](https://www.slytechs.com/free-license), with the exception of jNetPcap module which uses the Apache v2 license.
+### Licensing
+All modules are licensed under [_Sly Technologies Free License_](https://www.slytechs.com/free-license), with the exception of jNetPcap module which uses the _Apache v2_ license.
 
-**Note:** To enable root privilege for Java applications to access certain priviledged functions
+### Installation note
+To enable root privilege for Java applications to access certain priviledged functions
 <dl>
 <dt>Linux</dd>
 <dd><code>sudo setcap cap_net_raw,cap_net_admin=eip $JAVA_HOME/bin/java</code></dd>
