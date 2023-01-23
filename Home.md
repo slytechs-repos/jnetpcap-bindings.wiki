@@ -17,9 +17,8 @@ Lastly, version 1 of jNetPcap, had a lot of functionality bundled in that did no
 
 | Artifact           | Module                                 | Description |
 | ------------------ | -------------------------------------- | ------------------------------------------------------------------------- | 
-| jnet-common        | `com.slytechs.jnet.common`             | Common definitions |
-| jnet-layout        | `com.slytechs.jnet.layout`             | Binary structure layout |
-| jnet-packet        | `com.slytechs.jnet.packet`             | Net packet implementation |
+| jnet-common        | `com.slytechs.jnet.common`             | Common definitions and binary structures |
+| jnet-protocol      | `com.slytechs.jnet.protocol`           | Net protocol & packet implementation |
 | **jnetpcap**       | `org.jnetpcap`                         | Main libpcap java wrapper implemenation |
 | **jnapatech**      | `com.slytechs.jnet.jnapatech`          | Napatech NtAPI java wrapper implementation |
 | **jdpdk**          | `com.slytechs.jnet.jdpdk`              | Intel's DPDK java wrapper implementation |
