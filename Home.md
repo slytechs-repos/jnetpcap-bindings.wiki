@@ -39,3 +39,6 @@ Lastly, version 1 of jNetPcap, had a lot of functionality bundled in that did no
 <dt>MacOs</dd>
 <dd><code>sudo chown $(whoami):admin /dev/bpf*</code></dd>
 </dl>
+
+[^1]: [Sly Technologies Free License](https://www.slytechs.com/free-license)
+[^2]: Apache v2 License
