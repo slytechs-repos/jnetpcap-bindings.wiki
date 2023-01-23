@@ -32,6 +32,8 @@ Lastly, version 1 of jNetPcap, had a lot of functionality bundled in that did no
 | database-pack      | `com.slytechs.jnet.protocol.database`  | Database protocol pack |
 
 ## Notes
+**Note:** All modules are licensed under [Sly Technologies Free License](https://www.slytechs.com/free-license), with the exception of jNetPcap module which uses the Apache v2 license.
+
 **Note:** To enable root privilege for Java applications to access certain priviledged functions
 <dl>
 <dt>Linux</dd>
@@ -39,6 +41,3 @@ Lastly, version 1 of jNetPcap, had a lot of functionality bundled in that did no
 <dt>MacOs</dd>
 <dd><code>sudo chown $(whoami):admin /dev/bpf*</code></dd>
 </dl>
-
-[^1]: [Sly Technologies Free License](https://www.slytechs.com/free-license)
-[^2]: Apache v2 License
