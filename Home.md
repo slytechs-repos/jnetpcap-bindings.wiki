@@ -19,14 +19,9 @@ Lastly, version 1 of jNetPcap, had a lot of functionality bundled in that did no
 | com.slytechs.jnet | jnet-packet        | `com.slytechs.jnet.packet` | Net packet implementation |
 | com.slytechs.jnet | jnet-protocol      | `com.slytechs.jnet.protocol` | Net protocol definitions |
 | org.jnetpcap      | **jnetpcap**       | `org.jnetpcap` | Main libpcap java wrapper implemenation |
-| org.jnetpcap      | jnetpcap-packet    | `org.jnetpcap.packet` | Pcap packet implementation for jNetPcap |
-| org.jnetpcap      | jnetpcap-protocol  | `org.jnetpcap.protocol` | Pcap specific protocol implementation |
 | com.slytechs.jnet | **jnapatech**      | `com.slytechs.jnet.jnapatech` | Napatech NtAPI java wrapper implementation |
-| com.slytechs.jnet | jnapatech-packet   | `com.slytechs.jnet.jnapatech.packet` | Napatech packet implementation for jNapatech |
 | com.slytechs.jnet | **jdpdk**          | `com.slytechs.jnet.jdpdk` | Intel's DPDK java wrapper implementation |
-| com.slytechs.jnet | jdpdk-packet       | `com.slytechs.jnet.jdpdk.packet` | DPDK's packet implementation for jDPDK|
 | com.slytechs.jnet | **jnetworks**      | `com.slytechs.jnet.jnetworks` | High performance _Network Analyzer_ with reassembly and multi-CPU loading|
-| com.slytechs.jnet | jnetworks-packet   | `com.slytechs.jnet.jnetworks.packet` | A packet implementation for jNetworks |
 | com.slytechs.jnet | jnetworks-pcap     | `com.slytechs.jnet.jnetworks.pcap` | Libpcap binding for jNetworks |
 | com.slytechs.jnet | jnetworks-napatech | `com.slytechs.jnet.jnetworks.napatech` | Napatech binding for jNetworks |
 | com.slytechs.jnet | jnetworks-dpdk     | `com.slytechs.jnet.jnetworks.dpdk` | Intel binding for jNetworks |
