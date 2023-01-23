@@ -17,19 +17,20 @@ Lastly, version 1 of jNetPcap, had a lot of functionality bundled in that did no
 
 | Artifact           | Module                                 | Description |
 | ------------------ | -------------------------------------- | ------------------------------------------------------------------------- | 
-| jnet-common        | `com.slytechs.jnet.common`             | Common definitions and binary structures |
-| jnet-protocol      | `com.slytechs.jnet.protocol`           | Net protocol & packet implementation |
-| **jnetpcap**       | `org.jnetpcap`                         | Main libpcap java wrapper implemenation |
-| **jnapatech**      | `com.slytechs.jnet.jnapatech`          | Napatech NtAPI java wrapper implementation |
-| **jdpdk**          | `com.slytechs.jnet.jdpdk`              | Intel's DPDK java wrapper implementation |
+| jnet-base          | `com.slytechs.jnet.base`               | Common definitions and binary structures                                  |
+| **jnetpcap**       | `org.jnetpcap`                         | Main libpcap java wrapper implemenation                                   |
+| **jnetpcap-packet**| `com.slytechs.jnet.jnetpcap`           | jNetPcap libpcap Free/OEM licensed java wrapper extension to org.jnetpcap |
+| **jnapatech**      | `com.slytechs.jnet.jnapatech`          | Napatech NtAPI java wrapper implementation                                |
+| **jdpdk**          | `com.slytechs.jnet.jdpdk`              | Intel's DPDK java wrapper implementation                                  |
 | **jnetworks**      | `com.slytechs.jnet.jnetworks`          | High performance _Network Analyzer_ with reassembly and multi-CPU loading |
-| jnetworks-pcap     | `com.slytechs.jnet.jnetworks.pcap`     | Libpcap binding for jNetworks |
-| jnetworks-napatech | `com.slytechs.jnet.jnetworks.napatech` | Napatech binding for jNetworks |
-| jnetworks-dpdk     | `com.slytechs.jnet.jnetworks.dpdk`     | Intel DPDK binding for jNetworks |
-| voice-video-pack   | `com.slytechs.jnet.protocol.video`     | Voice & Video protocol pack |
-| telco-pack         | `com.slytechs.jnet.protocol.telco`     | Telco & Carrier protocol pack |
-| lte-pack           | `com.slytechs.jnet.protocol.lte`       | LTE protocol pack |
-| database-pack      | `com.slytechs.jnet.protocol.database`  | Database protocol pack |
+| jnetworks-pcap     | `com.slytechs.jnet.jnetworks.pcap`     | Libpcap binding for jNetworks                                             |
+| jnetworks-napatech | `com.slytechs.jnet.jnetworks.napatech` | Napatech binding for jNetworks                                            |
+| jnetworks-dpdk     | `com.slytechs.jnet.jnetworks.dpdk`     | Intel DPDK binding for jNetworks                                          |
+| voice-video-pack   | `com.slytechs.jnet.protocol.video`     | Voice & Video protocol pack                                               |
+| telco-pack         | `com.slytechs.jnet.protocol.telco`     | Telco & Carrier protocol pack                                             |
+| lte-pack           | `com.slytechs.jnet.protocol.lte`       | LTE protocol pack                                                         |
+| database-pack      | `com.slytechs.jnet.protocol.database`  | Database protocol pack                                                    |
+| ------------------ | -------------------------------------- | ------------------------------------------------------------------------- | 
 
 ## Notes
 **Note:** All modules are licensed under [Sly Technologies Free License](https://www.slytechs.com/free-license), with the exception of jNetPcap module which uses the Apache v2 license.
