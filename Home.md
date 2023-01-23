@@ -13,7 +13,7 @@ Lastly, version 1 of jNetPcap, had a lot of functionality bundled in that did no
 
 ## Related modules
 
-### GroupId: com.slytechs.jnet
+### GroupId: `com.slytechs.jnet`
 
 | Artifact           | Module                                 | Description |
 | ------------------ | -------------------------------------- | ------------------------------------------------------------------------- | 
