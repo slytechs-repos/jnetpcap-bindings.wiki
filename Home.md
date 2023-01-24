@@ -10,12 +10,3 @@ To perform higher level work, you do that in your code, as well as, you can util
 The license changed from LGPL to a less ristrictive Apache v2 license.
 
 Lastly, version 1 of jNetPcap, had a lot of functionality bundled in that did not belong at the libpcap binding level. In version 2 all extraneous functinality has been factored out into separate modules. This allows greater flexibility and less impact on the main jNetPcap module stability.
-
-## Installation note
-To enable root privilege for Java applications to access certain priviledged functions
-<dl>
-<dt>Linux</dd>
-<dd><code>sudo setcap cap_net_raw,cap_net_admin=eip $JAVA_HOME/bin/java</code></dd>
-<dt>MacOs</dd>
-<dd><code>sudo chown $(whoami):admin /dev/bpf*</code></dd>
-</dl>
