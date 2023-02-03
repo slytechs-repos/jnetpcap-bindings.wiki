@@ -1,6 +1,6 @@
 Welcome to the **jNetPcap v2**  wiki!
 
-**jNetPcap** is a java library wrapper for native libraries _libpcap, WinPcap and Npcap_. **jNetPcap** passes on all java method calls to native functions to perform the actual work. Outside of a very few utility class in the `org.jnetpcap.util` package, all of the **jNetPcap** code is related to exposing the native functionality in java environment.
+**jNetPcap** is a java library for native _libpcap, WinPcap and Npcap_ libraries. **jNetPcap** passes on all java method calls to native functions to perform the actual work. Outside of a very few utility class in the `org.jnetpcap.util` package, all of the **jNetPcap** code is related to exposing the native functionality in java environment.
 
 To perform higher level work, you do that in your code, as well as, you can utilize some of the companion modules such as _jnetpcap-pro_ module. The _jnetpcap-pro_ module provides functionality for dissecting and decoding packets and is separate from _jnetpcap_ mdoule. In legacy version 1 of jnetpcap, (hosted on SourceForge.net servers), this functionality used to bundled together in one package. This also created conflicts and made it hard in general to update one side of the version 1 library without impacting the other.
 
