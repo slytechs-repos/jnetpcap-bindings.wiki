@@ -1,1 +1,1 @@
-**jNetPcap version 2** - a thin native _libpcap_ library wrapper
+**jNetPcap version 2** - _libpcap_ Java library
